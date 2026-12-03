@@ -1,0 +1,270 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SPOTIBAI"
+                android:textColor="#D8B45A"
+                android:textSize="28sp"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:text="LOGOUT"
+                android:textColor="#121212"
+                android:textSize="11sp"
+                android:backgroundTint="#D8B45A"/>
+        </LinearLayout>
+
+        <!-- WELCOME -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to your music space."
+            android:textColor="#BBBBBB"
+            android:textSize="14sp"
+            android:layout_marginTop="18dp"/>
+
+        <!-- MUSIC LIBRARY -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="R&amp;B Music"
+            android:textColor="#D8B45A"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:layout_marginTop="35dp"/>
+
+        <!-- SONG 1 -->
+        <TextView
+            android:id="@+id/tvSong1"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="01. Golden Hour"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="18dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 2 -->
+        <TextView
+            android:id="@+id/tvSong2"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="02. Midnight Dreams"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 3 -->
+        <TextView
+            android:id="@+id/tvSong3"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="03. Summer Vibes"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 4 -->
+        <TextView
+            android:id="@+id/tvSong4"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="04. Snooze - SZA"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 5 -->
+        <TextView
+            android:id="@+id/tvSong5"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="05. Best Part - Daniel Caesar"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 6 -->
+        <TextView
+            android:id="@+id/tvSong6"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="06. Get You - Daniel Caesar"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 7 -->
+        <TextView
+            android:id="@+id/tvSong7"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="07. Japanese Denim - Daniel Caesar"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 8 -->
+        <TextView
+            android:id="@+id/tvSong8"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="08. Adorn - Miguel"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 9 -->
+        <TextView
+            android:id="@+id/tvSong9"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="09. Sure Thing - Miguel"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- SONG 10 -->
+        <TextView
+            android:id="@+id/tvSong10"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:gravity="center_vertical"
+            android:padding="15dp"
+            android:text="10. Focus - H.E.R."
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:background="#252525"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- NOW PLAYING -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NOW PLAYING"
+            android:textColor="#D8B45A"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="40dp"/>
+
+        <TextView
+            android:id="@+id/tvNowPlaying"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select a song"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="12dp"/>
+
+        <!-- PLAYER CONTROLS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="25dp">
+
+            <Button
+                android:id="@+id/btnPrevious"
+                android:layout_width="65dp"
+                android:layout_height="55dp"
+                android:text="|◀"
+                android:textColor="#D8B45A"
+                android:backgroundTint="#252525"/>
+
+            <Button
+                android:id="@+id/btnPlayPause"
+                android:layout_width="100dp"
+                android:layout_height="55dp"
+                android:text="PLAY"
+                android:textColor="#121212"
+                android:textStyle="bold"
+                android:backgroundTint="#D8B45A"
+                android:layout_marginHorizontal="12dp"/>
+
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="65dp"
+                android:layout_height="55dp"
+                android:text="▶|"
+                android:textColor="#D8B45A"
+                android:backgroundTint="#252525"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

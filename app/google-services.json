@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1060785638703",
+    "project_id": "spotibai-75868",
+    "storage_bucket": "spotibai-75868.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060785638703:android:6dd38336f9e5e14da925da",
+        "android_client_info": {
+          "package_name": "com.example.spotibai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc7-65MP2iDRZRT-NwetOqpl8VQFJ_zjM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
